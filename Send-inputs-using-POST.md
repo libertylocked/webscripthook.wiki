@@ -1,4 +1,4 @@
-# Send inputs using POST
+# Send inputs from front-end web to the game
 - You can send certain input to the game using POST requests. 
 - You need to create a JSON object in this format:
 ```

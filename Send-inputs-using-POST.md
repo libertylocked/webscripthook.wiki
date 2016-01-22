@@ -20,6 +20,11 @@
     <td>Previous radio station / Next radio station</td>
   </tr>
   <tr>
+    <td>"radioto"</td>
+    <td><a href="https://github.com/crosire/scripthookvdotnet/blob/dev/source/scripting/Game.hpp#L45">RadioStation</a> enum as string</td>
+    <td>Tune to specific radio station</td>
+  </tr>
+  <tr>
     <td>"repair"</td>
     <td>None</td>
     <td>Fix player's current vehicle</td>

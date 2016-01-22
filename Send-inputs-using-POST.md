@@ -5,7 +5,7 @@
 {"Cmd": <Some string command>, "Arg": <Some string argument>}
 ```
 - POST the JSON object to **/input**
-- **It is case sensitive**
+- **It is NOT case sensitive**
 
 # Input reference
 <table>

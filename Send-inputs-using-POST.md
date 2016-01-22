@@ -49,7 +49,7 @@
   </tr>
   <tr>
     <td>"weather"</td>
-    <td><a href="https://github.com/crosire/scripthookvdotnet/blob/master/source/scripting/World.hpp#L201"Weather</a> enum as string, e.g. "Raining"</td>
+    <td><a href="https://github.com/crosire/scripthookvdotnet/blob/master/source/scripting/World.hpp#L201"Weather</a> enum as string, e.g. "Raining"</a></td>
     <td>Set game world weather</td>
   </tr>
   <tr>

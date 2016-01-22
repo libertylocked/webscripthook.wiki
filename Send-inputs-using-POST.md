@@ -1,5 +1,7 @@
 *Please note that I am actively adding features. This page will be updated.*
 
+*Pull requests are welcome, if you want to add more stuff into it*
+
 # Send inputs from front-end web to the game
 - You can send certain input to the game using POST requests. 
 - You need to create a JSON object in this format:

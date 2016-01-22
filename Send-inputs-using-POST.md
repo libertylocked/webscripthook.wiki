@@ -8,7 +8,7 @@
 ```
 {"Cmd": <Some string command>, "Arg": <Some string argument>}
 ```
-- POST the JSON object to **/input**
+- POST the stringified JSON object to **/input**
 - **It is NOT case sensitive**
 
 # Input reference

@@ -44,12 +44,12 @@
   </tr>
   <tr>
     <td>"time"</td>
-    <td>TimeSpan in HH:mm:ss</td>
+    <td>TimeSpan in HH:mm:ss, e.g. "08:30:00"</td>
     <td>Set time of day</td>
   </tr>
   <tr>
     <td>"weather"</td>
-    <td><a href="https://github.com/crosire/scripthookvdotnet/blob/master/source/scripting/World.hpp#L201"Weather</a> enum as string, e.g. "Raining"</a></td>
+    <td><a href="https://github.com/crosire/scripthookvdotnet/blob/master/source/scripting/World.hpp#L201">Weather</a> enum as string, e.g. "Raining"</td>
     <td>Set game world weather</td>
   </tr>
   <tr>

@@ -69,4 +69,19 @@
     <td><a href="https://github.com/crosire/scripthookvdotnet/blob/master/source/scripting/VehicleHashes.hpp">VehicleHash</a> enum as string, e.g. "Buzzard"</td>
     <td>Spawn a vehicle in front of player</td>
   </tr>
+  <tr>
+    <td>"spawnped"</td>
+    <td><a href="https://github.com/crosire/scripthookvdotnet/blob/master/source/scripting/PedHashes.hpp">PedHash</a> enum as string, e.g. "Dom"</td>
+    <td>Spawn a ped in front of player</td>
+  </tr>
+  <tr>
+    <td>"giveweapon"</td>
+    <td><a href="https://github.com/crosire/scripthookvdotnet/blob/master/source/scripting/WeaponHashes.hpp">WeaponHash</a> enum as string, e.g. "APPistol"</td>
+    <td>Add a weapon to player's inventory with max ammo</td>
+  </tr>
+  <tr>
+    <td>"showsavemenu"</td>
+    <td>None</td>
+    <td>Show save menu</td>
+  </tr>
 </table>

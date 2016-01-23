@@ -1,7 +1,7 @@
 Welcome to the VStats wiki!
 
-- [Fetch stats using GET](https://github.com/LibertyLocked/VStats/wiki/Fetch-stats-using-GET)
-- [Send inputs using POST](https://github.com/LibertyLocked/VStats/wiki/Send-inputs-using-POST)
+- [Fetch stats using GET](https://github.com/LibertyLocked/VStats/wiki/1.-Fetch-stats-using-GET)
+- [Send inputs using POST](https://github.com/LibertyLocked/VStats/wiki/2.-Send-inputs-using-POST)
 
 
 # Quick Start

@@ -1,3 +1,0 @@
-## Basic skins
-
-## Advanced skins

@@ -5,7 +5,7 @@ Welcome to the WebScriptHook wiki!
 
 
 # Quick Start
-- Create a folder for you skin under "/skins" and create an "index.html"
+- Create a folder for you skin under "/apps" and create an "index.html"
 - Copy all the JS libraries or whatever framework you like under you skin folder
 
 > jQuery 1.11.3 and Bootstrap 3.3.6 are already available on the server, so you only have to do this 
@@ -35,13 +35,17 @@ function callback(data) {
 
 - In terms of sending inputs to the game, you will need to POST to **"/input"**
 ```javascript
-function sendToGame(cmd, arg) {
+function sendInput(cmd, arg, args, callback, errorCallback) {
+  var stringified = JSON.stringify({ "Cmd": cmd, "Arg" : arg, "Args" : args });
   $.ajax({
     url: '/input',
     type: 'post',
     dataType: 'json',
     success: null,
-    data: JSON.stringify({ "Cmd": cmd, "Arg" : arg }),
+    data: stringified,
+    timeout: 2000,
+    success: callback,
+    error: errorCallback,
   });
 }
 ```

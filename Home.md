@@ -5,7 +5,7 @@ Welcome to the WebScriptHook wiki!
 
 
 # Quick Start
-- Create a folder for you skin under "/apps" and create an "index.html"
+- Create a folder for your app under "/apps" and create an "index.html"
 - Copy all the JS libraries or whatever framework you like under you skin folder
 
 > jQuery 1.11.3 and Bootstrap 3.3.6 are already available on the server, so you only have to do this 

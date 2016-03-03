@@ -1,3 +1,2 @@
-## Basic apps
+## Web apps and extensions
 
-## Advanced apps

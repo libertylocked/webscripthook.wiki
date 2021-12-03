@@ -1,2 +1,0 @@
-## Web apps and extensions
-
